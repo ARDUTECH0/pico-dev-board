@@ -1,0 +1,96 @@
+BotSilk 'vcc'
+TopSilk 'GND'
+TopSilk '5V'
+TopSilk 'A17'
+TopSilk 'A16'
+TopSilk 'A15'
+TopSilk 'A13'
+TopSilk 'A26'
+TopSilk 'A27'
+TopSilk 'A14'
+TopSilk 'A12'
+TopSilk 'A34'
+TopSilk 'A35'
+TopSilk 'A32'
+TopSilk 'A33'
+TopSilk 'A25'
+TopSilk 'NC'
+TopSilk 'A39'
+TopSilk 'A38'
+TopSilk 'VN'
+TopSilk 'VP'
+TopSilk 'TX'
+TopSilk 'SDA'
+TopSilk 'RX'
+TopSilk 'SCL'
+TopSilk 'A19'
+TopSilk 'A23'
+TopSilk 'A5'
+TopSilk 'A18'
+TopSilk '3.3V'
+TopSilk 'GND'
+TopSilk 'EN'
+TopSilk 'BOOT'
+TopSilk 'SeifEmad'
+C9 N BotSilk '100nF' display= none
+C9 P BotSilk 'C9' display= none
+U5 N BotSilk 'CH340C' display= none
+U5 P BotSilk 'U5' display= none
+U3 N BotSilk 'AMS1117-5' display= none
+U3 P BotSilk 'U3' display= none
+H2 P BotSilk 'H2' display= none
+H2 N BotSilk 'KH-2.54PH180-1X15P-L11.5' display= none
+H1 P BotSilk 'H1' display= none
+H1 N BotSilk 'KH-2.54PH180-1X15P-L11.5' display= none
+C8 N BotSilk '100nF' display= none
+C8 P BotSilk 'C8' display= none
+C1 P BotSilk 'C1' display= none
+C1 N BotSilk '100nF' display= none
+C4 N TopSilk '100nF' display= none
+C4 P TopSilk 'C4' display= none
+ANT2 N TopSilk 'ANTENNA_WIFI_MIFA' display= none
+ANT2 P TopSilk 'ANT2' display= none
+USB1 N TopSilk 'TYPE-C-16P' display= none
+USB1 P TopSilk 'USB1' display= none
+U2 N TopSilk 'MPU-6050_C24112' display= none
+U2 P TopSilk 'U2' display= none
+U1 N TopSilk 'ESP32-PICO-D4' display= none
+U1 P TopSilk 'U1' display= none
+SW2 N TopSilk 'SKPMBHE010' display= none
+SW2 P TopSilk 'SW2' display= none
+SW1 N TopSilk 'SKPMBHE010' display= none
+SW1 P TopSilk 'SW1' display= none
+R3 N TopSilk '10K' display= none
+R3 P TopSilk 'R3' display= none
+R2 N TopSilk '10K' display= none
+R2 P TopSilk 'R2' display= none
+R6 N TopSilk '10kΩ' display= none
+R6 P TopSilk 'R6' display= none
+R5 N TopSilk '10kΩ' display= none
+R5 P TopSilk 'R5' display= none
+R4 N TopSilk '10kΩ' display= none
+R4 P TopSilk 'R4' display= none
+R1 N TopSilk '10kΩ' display= none
+R1 P TopSilk 'R1' display= none
+RTS1 N TopSilk 'MMBT2222A-G' display= none
+RTS1 P TopSilk 'RTS1' display= none
+DTR1 N TopSilk 'MMBT2222A-G' display= none
+DTR1 P TopSilk 'DTR1' display= none
+C3 N TopSilk '10uF' display= none
+C3 P TopSilk 'C3' display= none
+C7 N TopSilk '100nF' display= none
+C7 P TopSilk 'C7' display= none
+C6 N TopSilk '100nF' display= none
+C6 P TopSilk 'C6' display= none
+C5 N TopSilk '100nF' display= none
+C5 P TopSilk 'C5' display= none
+C2 N TopSilk '100nF' display= none
+C2 P TopSilk 'C2' display= none
+4 N TopSilk 'WS2812B-2020' display= none
+4 P TopSilk '4' display= none
+3 N TopSilk 'WS2812B-2020' display= none
+3 P TopSilk '3' display= none
+2 N TopSilk 'WS2812B-2020' display= none
+2 P TopSilk '2' display= none
+1 N TopSilk 'WS2812B-2020' display= none
+1 P TopSilk '1' display= none

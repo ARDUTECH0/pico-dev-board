@@ -1,0 +1,214 @@
+===== Sheet_1.json
+         ref=['A'] val=['A'] pkg=NONE LCSC= MPN=?
+         ref=['U1'] val=['ESP32-PICO-D4'] pkg=LGA-48_L7.0-W7.0-P0.50-BL-EP5.4 LCSC=C193707 MPN=ESP32-PICO-D4
+  FLAG F~part_netLabel_netPort~1070~-740~180~gge2368~~0^^1070~-740^^3.3~#FF0000~1092.01~-736.17~0~~1~Times New Roman~8pt~flag_gge325^^PL~1070 -740 1075 -745 1090 -745 
+  FLAG F~part_netLabel_netPort~1085~-710~180~gge2422~~0^^1085~-710^^3.3~#FF0000~1107.01~-706.17~0~~1~Times New Roman~8pt~flag_gge328^^PL~1085 -710 1090 -715 1105 -715 
+  FLAG F~part_netLabel_netPort~1080~-650~180~gge2443~~0^^1080~-650^^3.3~#FF0000~1102.01~-646.17~0~~1~Times New Roman~8pt~flag_gge331^^PL~1080 -650 1085 -655 1100 -655 
+  FLAG F~part_netLabel_netPort~825~-580~0~gge2464~~0^^825~-580^^3.3~#FF0000~789.66~-576.44~0~~1~Times New Roman~8pt~flag_gge334^^PL~825 -580 820 -575 805 -575 805 -585
+  FLAG F~part_netLabel_netPort~815~-730~0~gge2485~~0^^815~-730^^3.3~#FF0000~779.63~-726.46~0~~1~Times New Roman~8pt~flag_gge337^^PL~815 -730 810 -725 795 -725 795 -735
+  FLAG F~part_netLabel_netPort~835~-740~0~gge2506~~0^^835~-740^^3.3~#FF0000~799.66~-736.44~0~~1~Times New Roman~8pt~flag_gge340^^PL~835 -740 830 -735 815 -735 815 -745
+  FLAG F~part_netLabel_netPort~795~-775~0~gge2527~~0^^795~-775^^3.3~#FF0000~759.64~-771.72~0~~1~Times New Roman~8pt~flag_gge343^^PL~795 -775 790 -770 775 -770 775 -780
+  FLAG F~part_netLabel_netPort~65~-755~90~gge2938~~0^^65~-755^^ANT~#0000FF~68.55~-709.02~270~start~1~Times New Roman~8pt~flag_gge346^^PL~65 -755 70 -750 70 -735 60 -73
+   R R~15~-790~~~220~140~#000000~1~0~none~gge2991~0~
+   T T~L~195~-660~0~#0000FF~~9pt~~~~comment~ANT~1~start~gge2994~0~pinpart
+  FLAG F~part_netLabel_netPort~835~-755~0~gge3009~~0^^835~-755^^ANT~#0000FF~789.02~-751.4434375~0~start~1~Times New Roman~8pt~flag_gge349^^PL~835 -755 830 -750 815 -75
+   R R~735~-795~~~390~290~#000000~1~0~none~gge3027~0~
+  FLAG F~part_netLabel_gnD~1080~-770~180~gge3033~~0^^1080~-770^^GND~#000000~1067.0078125~-789.09375~0~start~1~Times New Roman~9pt~flag_gge352^^PL~1080 -780 1080 -770~#
+   O O~1055~-540~gge3090~M 1051 -544 L 1059 -536 M 1059 -544 L 1051 -536~#33cc33~0
+         ref=['U2'] val=['MPU-6050_C24112'] pkg=QFN-24_L4.0-W4.0-P0.50-BL-EP2.7 LCSC=C24112 MPN=MPU-6050
+  FLAG F~part_netLabel_netPort~560~-605~180~gge5262~~0^^560~-605^^3.3~#FF0000~582.03~-601.58~0~~1~Times New Roman~8pt~flag_gge355^^PL~560 -605 565 -610 580 -610 580 -6
+  FLAG F~part_netLabel_gnD~595~-660~90~gge5280~~0^^595~-660^^GND~#000000~611.5~-655.9375~0~start~1~Times New Roman~9pt~flag_gge358^^PL~605 -660 595 -660~#000000~1~0~tr
+  FLAG F~part_netLabel_gnD~475~-770~180~gge5337~~0^^475~-770^^GND~#000000~462.0078125~-789.09375~0~start~1~Times New Roman~9pt~flag_gge361^^PL~475 -780 475 -770~#00000
+   O O~530~-645~gge5394~M 526 -649 L 534 -641 M 534 -649 L 526 -641~#33cc33~0
+   O O~530~-635~gge5400~M 526 -639 L 534 -631 M 534 -639 L 526 -631~#33cc33~0
+   O O~530~-625~gge5406~M 526 -629 L 534 -621 M 534 -629 L 526 -621~#33cc33~0
+   O O~530~-615~gge5412~M 526 -619 L 534 -611 M 534 -619 L 526 -611~#33cc33~0
+  FLAG F~part_netLabel_gnD~390~-715~180~gge5424~~0^^390~-715^^GND~#000000~377.0078125~-734~0~start~1~Times New Roman~9pt~flag_gge364^^PL~390 -725 390 -715~#000000~1~0~
+   O O~420~-705~gge5481~M 416 -709 L 424 -701 M 424 -709 L 416 -701~#33cc33~0
+   O O~420~-695~gge5487~M 416 -699 L 424 -691 M 424 -699 L 416 -691~#33cc33~0
+   O O~420~-685~gge5493~M 416 -689 L 424 -681 M 424 -689 L 416 -681~#33cc33~0
+   O O~420~-675~gge5499~M 416 -679 L 424 -671 M 424 -679 L 416 -671~#33cc33~0
+  FLAG F~part_netLabel_gnD~380~-645~180~gge5511~~0^^380~-645^^GND~#000000~367.015625~-664.125~0~start~1~Times New Roman~9pt~flag_gge367^^PL~380 -655 380 -645~#000000~1
+  FLAG F~part_netLabel_gnD~375~-595~270~gge5568~~0^^375~-595^^GND~#000000~332.53125~-591.078125~0~start~1~Times New Roman~9pt~flag_gge370^^PL~365 -595 375 -595~#000000
+   O O~420~-665~gge5625~M 416 -669 L 424 -661 M 424 -669 L 416 -661~#33cc33~0
+   O O~420~-655~gge5631~M 416 -659 L 424 -651 M 424 -659 L 416 -651~#33cc33~0
+  FLAG F~part_netLabel_netPort~580~-715~270~gge5643~~0^^580~-715^^SDA~#0000FF~583.83~-736.93~270~~1~Times New Roman~8pt~flag_gge373^^PL~580 -715 575 -720 575 -735 585 
+  FLAG F~part_netLabel_netPort~580~-705~180~gge5676~~0^^580~-705^^SCL~#0000FF~601.86~-701.17~0~~1~Times New Roman~8pt~flag_gge376^^PL~580 -705 585 -710 600 -710 600 -7
+   T T~L~657.015625~-583~0~#000000~Times New Roman~9pt~~~~comment~GND~1~start~gge5805~0~pinpart
+  FLAG F~part_netLabel_gnD~670~-610~0~gge5811~~0^^670~-610^^GND~#000000~657.015625~-583~0~start~1~Times New Roman~9pt~flag_gge379^^PL~670 -600 670 -610~#000000~1~0~tra
+  FLAG F~part_netLabel_gnD~50~-755~270~gge6709~~0^^50~-755^^GND~#000000~7.5234375~-750.9296875~0~start~1~Times New Roman~9pt~flag_gge382^^PL~40 -755 50 -755~#000000~1~
+         ref=['U5'] val=['CH340C'] pkg=SOP-16_L10.0-W3.9-P1.27-LS6.0-BL LCSC=C84681 MPN=CH340C
+   R R~20~-550~~~290~495~#000000~1~0~none~gge7132~0~
+  FLAG F~part_netLabel_gnD~95~-520~180~gge7135~~0^^95~-520^^GND~#000000~82.0078125~-539~0~start~1~Times New Roman~9pt~flag_gge385^^PL~95 -530 95 -520~#000000~1~0~trans
+         ref=['C3'] val=['10uF'] pkg=C0805 LCSC=C342745 MPN=C2012X7R1A106KT0A0E
+  FLAG F~part_netLabel_gnD~35~-490~180~gge7348~~0^^35~-490^^GND~#000000~22.0078125~-509~0~start~1~Times New Roman~9pt~flag_gge388^^PL~35 -500 35 -490~#000000~1~0~trans
+  FLAG F~part_netLabel_+5V~245~-525~0~gge7405~~0^^245~-525^^+5V~#000000~235~-537~0~start~1~Times New Roman~9pt~flag_gge391^^PL~245 -535 245 -525~#000000~1~0~none~gge74
+         ref=['R3'] val=['10K'] pkg=R0805 LCSC=C149881 MPN=QR0805J10KP05
+         ref=['R2'] val=['10K'] pkg=R0805 LCSC=C149881 MPN=QR0805J10KP05
+  FLAG F~part_netLabel_gnD~210~-280~0~gge7603~~0^^210~-280^^GND~#000000~197.0234375~-252.78125~0~start~1~Times New Roman~9pt~flag_gge394^^PL~210 -270 210 -280~#000000~
+  FLAG F~part_netLabel_netPort~225~-405~180~gge7702~~0^^225~-405^^Boot~#0000FF~247.15~-401.29~0~start~1~Times New Roman~8pt~flag_gge397^^PL~225 -405 230 -410 245 -410 
+         ref=['DTR1'] val=['MMBT2222A-G'] pkg=SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR LCSC=C164898 MPN=MMBT2222A-G
+  FLAG F~part_netLabel_netPort~110~-380~0~gge7816~~0^^110~-380^^RTS~#0000FF~70.04~-376.58~0~start~1~Times New Roman~8pt~flag_gge400^^PL~110 -380 105 -375 90 -375 90 -3
+  FLAG F~part_netLabel_netPort~110~-315~0~gge7834~~0^^110~-315^^DTR~#0000FF~66.89~-311.44~0~start~1~Times New Roman~8pt~flag_gge403^^PL~110 -315 105 -310 90 -310 90 -3
+  FLAG F~part_netLabel_netPort~220~-335~180~gge7852~~0^^220~-335^^EN~#0000FF~241.72~-331.62~0~start~1~Times New Roman~8pt~flag_gge406^^PL~220 -335 225 -340 240 -340 24
+         ref=['RTS1'] val=['MMBT2222A-G'] pkg=SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR LCSC=C164898 MPN=MMBT2222A-G
+  FLAG F~part_netLabel_netPort~270~-500~180~gge7969~~0^^270~-500^^RTS~#0000FF~291.08~-496.44~0~~1~Times New Roman~8pt~flag_gge409^^PL~270 -500 275 -505 290 -505 290 -4
+  FLAG F~part_netLabel_netPort~265~-485~180~gge7993~~0^^265~-485^^DTR~#0000FF~286.4~-481.6~0~~1~Times New Roman~8pt~flag_gge412^^PL~265 -485 270 -490 285 -490 285 -480
+   O O~220~-510~gge8027~M 216 -514 L 224 -506 M 224 -514 L 216 -506~#33cc33~0
+   O O~120~-460~gge8033~M 116 -464 L 124 -456 M 124 -464 L 116 -456~#33cc33~0
+   O O~120~-450~gge8039~M 116 -454 L 124 -446 M 124 -454 L 116 -446~#33cc33~0
+  FLAG F~part_netLabel_netPort~120~-510~0~gge8051~~0^^120~-510^^RX~#0000FF~98~-506.4~0~end~1~Times New Roman~8pt~flag_gge415^^PL~120 -510 115 -505 100 -505 100 -515 11
+  FLAG F~part_netLabel_netPort~1085~-680~180~gge8087~~0^^1085~-680^^RX~#0000FF~1106.85~-676.49~0~~1~Times New Roman~8pt~flag_gge418^^PL~1085 -680 1090 -685 1105 -685 1
+  FLAG F~part_netLabel_netPort~1085~-690~180~gge8108~~0^^1085~-690^^TX~#0000FF~1106.81~-686.44~0~~1~Times New Roman~8pt~flag_gge421^^PL~1085 -690 1090 -695 1105 -695 1
+  FLAG F~part_netLabel_netPort~120~-500~0~gge8129~~0^^120~-500^^TX~#0000FF~83.93~-496.34~0~~1~Times New Roman~8pt~flag_gge424^^PL~120 -500 115 -495 100 -495 100 -505 1
+         ref=['C1'] val=['100nF'] pkg=C0805 LCSC=C575472 MPN=0805F104Z500CT
+         ref=['C2'] val=['100nF'] pkg=C0805 LCSC=C575472 MPN=0805F104Z500CT
+  FLAG F~part_netLabel_gnD~335~-625~0~gge8803~~0^^335~-625^^GND~#000000~322.0234375~-597.796875~0~start~1~Times New Roman~9pt~flag_gge427^^PL~335 -615 335 -625~#000000
+         ref=['C5'] val=['100nF'] pkg=C0805 LCSC=C575472 MPN=0805F104Z500CT
+  FLAG F~part_netLabel_gnD~305~-650~270~gge8984~~0^^305~-650^^GND~#000000~275~-665~0~start~1~Times New Roman~9pt~flag_gge430^^PL~295 -650 305 -650~#000000~1~0~transpar
+         ref=['C6'] val=['100nF'] pkg=C0805 LCSC=C575472 MPN=0805F104Z500CT
+  FLAG F~part_netLabel_gnD~605~-680~90~gge9128~~0^^605~-680^^GND~#000000~621.5078125~-676~0~start~1~Times New Roman~9pt~flag_gge433^^PL~615 -680 605 -680~#000000~1~0~t
+   O O~220~-480~gge9212~M 216 -484 L 224 -476 M 224 -484 L 216 -476~#33cc33~0
+   O O~220~-470~gge9218~M 216 -474 L 224 -466 M 224 -474 L 216 -466~#33cc33~0
+   O O~220~-460~gge9224~M 216 -464 L 224 -456 M 224 -464 L 216 -456~#33cc33~0
+   O O~220~-450~gge9230~M 216 -454 L 224 -446 M 224 -454 L 216 -446~#33cc33~0
+  FLAG F~part_netLabel_netPort~830~-680~0~gge9251~~0^^830~-680^^EN~#0000FF~794.65~-676.24~0~~1~Times New Roman~8pt~flag_gge436^^PL~830 -680 825 -675 810 -675 810 -685 
+  FLAG F~part_netLabel_netPort~845~-540~0~gge9290~~0^^845~-540^^Boot~#0000FF~802.24~-536.59~0~~1~Times New Roman~8pt~flag_gge439^^PL~845 -540 840 -535 825 -535 825 -54
+         ref=['SW2'] val=['SKPMBHE010'] pkg=KEY-SMD_2P-L6.0-W6.0-P6.00 LCSC=C115350 MPN=SKPMBHE010
+  FLAG F~part_netLabel_gnD~265~-190~180~gge9482~~0^^265~-190^^GND~#000000~252.015625~-209~0~start~1~Times New Roman~9pt~flag_gge442^^PL~265 -200 265 -190~#000000~1~0~t
+         ref=['SW1'] val=['SKPMBHE010'] pkg=KEY-SMD_2P-L6.0-W6.0-P6.00 LCSC=C115350 MPN=SKPMBHE010
+  FLAG F~part_netLabel_gnD~285~-140~180~gge9683~~0^^285~-140^^GND~#000000~272.015625~-159~0~start~1~Times New Roman~9pt~flag_gge445^^PL~285 -150 285 -140~#000000~1~0~t
+  FLAG F~part_netLabel_netPort~180~-185~270~gge9713~~0^^180~-185^^EN~#0000FF~183.38~-206.72~270~~1~Times New Roman~8pt~flag_gge448^^PL~180 -185 175 -190 175 -205 185 -
+  FLAG F~part_netLabel_netPort~180~-140~90~gge9736~~0^^180~-140^^Boot~#0000FF~183.27~-96.6~270~~1~Times New Roman~8pt~flag_gge451^^PL~180 -140 185 -135 185 -120 175 -1
+         ref=['R4'] val=['10kΩ'] pkg=R0805 LCSC=C346681 MPN=RNCS0805BKE10K0
+         ref=['R5'] val=['10kΩ'] pkg=R0805 LCSC=C346681 MPN=RNCS0805BKE10K0
+  FLAG F~part_netLabel_netPort~60~-185~0~gge9938~~0^^60~-185^^3.3~#FF0000~24.68~-181.44~0~~1~Times New Roman~8pt~flag_gge454^^PL~60 -185 55 -180 40 -180 40 -190 55 -19
+  FLAG F~part_netLabel_netPort~60~-135~0~gge9956~~0^^60~-135^^3.3~#FF0000~24.66~-131.3~0~~1~Times New Roman~8pt~flag_gge457^^PL~60 -135 55 -130 40 -130 40 -140 55 -140
+  FLAG F~part_netLabel_netPort~1085~-670~180~gge9974~~0^^1085~-670^^SCL~#0000FF~1106.86~-666.17~0~start~1~Times New Roman~8pt~flag_gge460^^PL~1085 -670 1090 -675 1105 
+  FLAG F~part_netLabel_netPort~1085~-700~180~gge9995~~0^^1085~-700^^SDA~#0000FF~1106.93~-696.17~0~~1~Times New Roman~8pt~flag_gge463^^PL~1085 -700 1090 -705 1105 -705 
+         ref=['U3'] val=['AMS1117-5'] pkg=SOT-223-3_L6.5-W3.4-P2.30-LS7.0-BR LCSC=C6186 MPN=AMS1117-3.3
+   R R~315~-500~~~815~375~#000000~1~0~none~gge10124~0~
+  FLAG F~part_netLabel_+5V~385~-340~90~gge10127~~0^^385~-340^^+5V~#000000~352.734375~-336~0~start~1~Times New Roman~9pt~flag_gge466^^PL~375 -340 385 -340~#000000~1~0~n
+  FLAG F~part_netLabel_netPort~385~-360~0~gge10169~~0^^385~-360^^3.3~#FF0000~349.66~-356.3~0~~1~Times New Roman~8pt~flag_gge469^^PL~385 -360 380 -355 365 -355 365 -365
+  FLAG F~part_netLabel_netPort~560~-360~180~gge10187~~0^^560~-360^^3.3~#FF0000~582.02~-356.72~0~~1~Times New Roman~8pt~flag_gge472^^PL~560 -360 565 -365 580 -365 580 -
+  FLAG F~part_netLabel_gnD~385~-400~270~gge10208~~0^^385~-400^^GND~#000000~342.515625~-396~0~start~1~Times New Roman~9pt~flag_gge475^^PL~375 -400 385 -400~#000000~1~0~
+         ref=['C7'] val=['100nF'] pkg=C0805 LCSC=C575472 MPN=0805F104Z500CT
+         ref=['C8'] val=['100nF'] pkg=C0805 LCSC=C575472 MPN=0805F104Z500CT
+  FLAG F~part_netLabel_gnD~430~-275~0~gge10436~~0^^430~-275^^GND~#000000~417.0078125~-247.71875~0~start~1~Times New Roman~9pt~flag_gge478^^PL~430 -265 430 -275~#000000
+         ref=['USB1'] val=['TYPE-C-16P'] pkg=USB-C-SMD_KH-TYPE-C-16P LCSC=C709357 MPN=KH-TYPE-C-16P
+   R R~240~-790~~~480~225~#000000~1~0~none~gge10943~0~
+   R R~985~-160~~~120~30~#000000~1~0~none~gge10946~0~
+   R R~190~-670~~~35~15~#000000~1~0~none~gge10952~0~
+   R R~710~-500~~~15~375~#000000~1~0~none~gge10991~0~
+  FLAG F~part_netLabel_+5V~980~-375~270~gge10994~~0^^980~-375^^+5V~#000000~990.5~-371.078125~0~start~1~Times New Roman~9pt~flag_gge481^^PL~990 -375 980 -375~#000000~1~
+  FLAG F~part_netLabel_+5V~845~-375~90~gge11050~~0^^845~-375^^+5V~#000000~813.03125~-370.9296875~0~start~1~Times New Roman~9pt~flag_gge484^^PL~835 -375 845 -375~#00000
+  FLAG F~part_netLabel_+5V~845~-325~90~gge11068~~0^^845~-325^^+5V~#000000~813.03125~-320.9140625~0~start~1~Times New Roman~9pt~flag_gge487^^PL~835 -325 845 -325~#00000
+  FLAG F~part_netLabel_+5V~965~-325~270~gge11086~~0^^965~-325^^+5V~#000000~975.5~-320.9375~0~start~1~Times New Roman~9pt~flag_gge490^^PL~975 -325 965 -325~#000000~1~0~
+  FLAG F~part_netLabel_gnD~965~-305~0~gge11131~~0^^965~-305^^GND~#000000~952.0078125~-277.703125~0~start~1~Times New Roman~9pt~flag_gge493^^PL~965 -295 965 -305~#00000
+  FLAG F~part_netLabel_gnD~840~-305~0~gge11188~~0^^840~-305^^GND~#000000~827.0078125~-277.703125~0~start~1~Times New Roman~9pt~flag_gge496^^PL~840 -295 840 -305~#00000
+  FLAG F~part_netLabel_gnD~835~-395~180~gge11275~~0^^835~-395^^GND~#000000~822.015625~-414.1015625~0~start~1~Times New Roman~9pt~flag_gge499^^PL~835 -405 835 -395~#000
+  FLAG F~part_netLabel_gnD~985~-395~180~gge11320~~0^^985~-395^^GND~#000000~972.015625~-414.1015625~0~start~1~Times New Roman~9pt~flag_gge502^^PL~985 -405 985 -395~#000
+  FLAG F~part_netLabel_netPort~970~-360~180~gge11383~~0^^970~-360^^D-~#0000FF~992.21~-357.86~0~start~1~Times New Roman~8pt~flag_gge505^^PL~970 -360 975 -365 990 -365 9
+  FLAG F~part_netLabel_netPort~960~-345~180~gge11398~~0^^960~-345^^D+~#0000FF~981.81~-342.86~0~start~1~Times New Roman~8pt~flag_gge508^^PL~960 -345 965 -350 980 -350 9
+  FLAG F~part_netLabel_netPort~835~-355~0~gge11428~~0^^835~-355^^D+~#0000FF~799.51~-349.92~0~~1~Times New Roman~8pt~flag_gge511^^PL~835 -355 830 -350 815 -350 815 -360
+  FLAG F~part_netLabel_netPort~835~-345~0~gge11449~~0^^835~-345^^D-~#0000FF~801.57~-339.94~0~~1~Times New Roman~8pt~flag_gge514^^PL~835 -345 830 -340 815 -340 815 -350
+   O O~920~-275~gge11467~M 916 -279 L 924 -271 M 924 -279 L 916 -271~#33cc33~0
+   O O~910~-275~gge11473~M 906 -279 L 914 -271 M 914 -279 L 906 -271~#33cc33~0
+   O O~900~-275~gge11479~M 896 -279 L 904 -271 M 904 -279 L 896 -271~#33cc33~0
+   O O~890~-275~gge11485~M 886 -279 L 894 -271 M 894 -279 L 886 -271~#33cc33~0
+   O O~850~-335~gge11491~M 846 -339 L 854 -331 M 854 -339 L 846 -331~#33cc33~0
+   O O~960~-365~gge11497~M 956 -369 L 964 -361 M 964 -369 L 956 -361~#33cc33~0
+         ref=['R1'] val=['10kΩ'] pkg=R0805 LCSC=C346681 MPN=RNCS0805BKE10K0
+  FLAG F~part_netLabel_gnD~1035~-335~90~gge11587~~0^^1035~-335^^GND~#000000~1051.5078125~-331.0078125~0~start~1~Times New Roman~9pt~flag_gge517^^PL~1045 -335 1035 -335
+         ref=['R6'] val=['10kΩ'] pkg=R0805 LCSC=C346681 MPN=RNCS0805BKE10K0
+  FLAG F~part_netLabel_gnD~785~-365~270~gge11719~~0^^785~-365^^GND~#000000~742.515625~-361.0078125~0~start~1~Times New Roman~9pt~flag_gge520^^PL~775 -365 785 -365~#000
+  FLAG F~part_netLabel_netPort~840~-550~0~gge12220~~0^^840~-550^^RGBDATA~#0000FF~768.49~-546.38~0~~1~Times New Roman~8pt~flag_gge523^^PL~840 -550 835 -545 820 -545 820
+         ref=['H2'] val=['KH-2.54PH180-1X15P-L11.5'] pkg=HDR-TH_15P-P2.54-V-M LCSC=C2932704 MPN=KH-2.54PH180-1X15P-L11.5
+  FLAG F~part_netLabel_gnD~570~-305~270~gge13249~~0^^570~-305^^GND~#000000~527.515625~-300.9296875~0~start~1~Times New Roman~9pt~flag_gge526^^PL~560 -305 570 -305~#000
+  FLAG F~part_netLabel_+5V~560~-295~90~gge13306~~0^^560~-295^^+5V~#000000~528.0859375~-290.9296875~0~start~1~Times New Roman~9pt~flag_gge529^^PL~550 -295 560 -295~#000
+  FLAG F~part_netLabel_netPort~865~-670~0~gge13345~~0^^865~-670^^AT34~#0000FF~788~-666.4~0~end~1~Times New Roman~8pt~flag_gge532^^PL~865 -670 860 -665 845 -665 845 -67
+  FLAG F~part_netLabel_netPort~870~-660~0~gge13378~~0^^870~-660^^AT35~#0000FF~775.11~-656.49~0~~1~Times New Roman~8pt~flag_gge535^^PL~870 -660 865 -655 850 -655 850 -6
+  FLAG F~part_netLabel_netPort~875~-650~0~gge13411~~0^^875~-650^^AT32~#0000FF~789.6~-646.21~0~end~1~Times New Roman~8pt~flag_gge538^^PL~875 -650 870 -645 855 -645 855 
+  FLAG F~part_netLabel_netPort~875~-640~0~gge13441~~0^^875~-640^^AT33~#0000FF~765.11~-636.49~0~~1~Times New Roman~8pt~flag_gge541^^PL~875 -640 870 -635 855 -635 855 -6
+  FLAG F~part_netLabel_netPort~875~-630~0~gge13471~~0^^875~-630^^AT25~#0000FF~788~-626.4~0~end~1~Times New Roman~8pt~flag_gge544^^PL~875 -630 870 -625 855 -625 855 -63
+  FLAG F~part_netLabel_netPort~865~-620~0~gge13501~~0^^865~-620^^AT26~#0000FF~765.11~-616.49~0~~1~Times New Roman~8pt~flag_gge547^^PL~865 -620 860 -615 845 -615 845 -6
+  FLAG F~part_netLabel_netPort~865~-610~0~gge13534~~0^^865~-610^^AT27~#0000FF~765.11~-606.49~0~~1~Times New Roman~8pt~flag_gge550^^PL~865 -610 860 -605 845 -605 845 -6
+  FLAG F~part_netLabel_netPort~875~-600~0~gge13585~~0^^875~-600^^AT14~#0000FF~789.6~-596.21~0~end~1~Times New Roman~8pt~flag_gge553^^PL~875 -600 870 -595 855 -595 855 
+  FLAG F~part_netLabel_netPort~855~-560~0~gge13615~~0^^855~-560^^AT15~#0000FF~765.11~-556.49~0~~1~Times New Roman~8pt~flag_gge556^^PL~855 -560 850 -555 835 -555 835 -5
+  FLAG F~part_netLabel_netPort~860~-570~0~gge13654~~0^^860~-570^^AT13~#0000FF~789.6~-566.21~0~end~1~Times New Roman~8pt~flag_gge559^^PL~860 -570 855 -565 840 -565 840 
+  FLAG F~part_netLabel_netPort~875~-590~0~gge13687~~0^^875~-590^^AT12~#0000FF~788~-586.4~0~end~1~Times New Roman~8pt~flag_gge562^^PL~875 -590 870 -585 855 -585 855 -59
+  FLAG F~part_netLabel_netPort~1055~-530~180~gge13717~~0^^1055~-530^^AT16~#0000FF~1083.4~-526.51~0~~1~Times New Roman~8pt~flag_gge565^^PL~1055 -530 1060 -535 1075 -535
+  FLAG F~part_netLabel_netPort~1065~-550~180~gge13747~~0^^1065~-550^^AT17~#0000FF~1113.32~-546.3~0~~1~Times New Roman~8pt~flag_gge568^^PL~1065 -550 1070 -555 1085 -555
+  FLAG F~part_netLabel_netPort~1070~-630~180~gge13780~~0^^1070~-630^^AT18~#0000FF~1118.32~-626.3~0~~1~Times New Roman~8pt~flag_gge571^^PL~1070 -630 1075 -635 1090 -635
+  FLAG F~part_netLabel_netPort~1070~-660~180~gge13813~~0^^1070~-660^^AT19~#0000FF~1118.32~-656.3~0~~1~Times New Roman~8pt~flag_gge574^^PL~1070 -660 1075 -665 1090 -665
+  FLAG F~part_netLabel_netPort~580~-165~0~gge13852~~0^^580~-165^^AT34~#0000FF~508~-161.4~0~end~1~Times New Roman~8pt~flag_gge577^^PL~580 -165 575 -160 560 -160 560 -17
+  FLAG F~part_netLabel_netPort~580~-175~0~gge13867~~0^^580~-175^^AT35~#0000FF~485.11~-171.49~0~start~1~Times New Roman~8pt~flag_gge580^^PL~580 -175 575 -170 560 -170 5
+  FLAG F~part_netLabel_netPort~580~-185~0~gge13882~~0^^580~-185^^AT32~#0000FF~509.6~-181.21~0~end~1~Times New Roman~8pt~flag_gge583^^PL~580 -185 575 -180 560 -180 560 
+  FLAG F~part_netLabel_netPort~580~-195~0~gge13897~~0^^580~-195^^AT33~#0000FF~485.11~-191.49~0~start~1~Times New Roman~8pt~flag_gge586^^PL~580 -195 575 -190 560 -190 5
+  FLAG F~part_netLabel_netPort~580~-205~0~gge13912~~0^^580~-205^^AT25~#0000FF~508~-201.4~0~end~1~Times New Roman~8pt~flag_gge589^^PL~580 -205 575 -200 560 -200 560 -21
+  FLAG F~part_netLabel_netPort~580~-215~0~gge13927~~0^^580~-215^^AT26~#0000FF~485.11~-211.49~0~start~1~Times New Roman~8pt~flag_gge592^^PL~580 -215 575 -210 560 -210 5
+  FLAG F~part_netLabel_netPort~580~-225~0~gge13942~~0^^580~-225^^AT27~#0000FF~485.11~-221.49~0~start~1~Times New Roman~8pt~flag_gge595^^PL~580 -225 575 -220 560 -220 5
+  FLAG F~part_netLabel_netPort~580~-235~0~gge13957~~0^^580~-235^^AT14~#0000FF~509.6~-231.21~0~end~1~Times New Roman~8pt~flag_gge598^^PL~580 -235 575 -230 560 -230 560 
+  FLAG F~part_netLabel_netPort~580~-245~0~gge13972~~0^^580~-245^^AT12~#0000FF~508~-241.4~0~end~1~Times New Roman~8pt~flag_gge601^^PL~580 -245 575 -240 560 -240 560 -25
+  FLAG F~part_netLabel_netPort~580~-255~0~gge13987~~0^^580~-255^^AT13~#0000FF~509.6~-251.21~0~end~1~Times New Roman~8pt~flag_gge604^^PL~580 -255 575 -250 560 -250 560 
+  FLAG F~part_netLabel_netPort~580~-265~0~gge14002~~0^^580~-265^^AT15~#0000FF~485.11~-261.49~0~start~1~Times New Roman~8pt~flag_gge607^^PL~580 -265 575 -260 560 -260 5
+  FLAG F~part_netLabel_netPort~580~-275~0~gge14071~~0^^580~-275^^AT16~#0000FF~483.33~-271.44~0~start~1~Times New Roman~8pt~flag_gge610^^PL~580 -275 575 -270 560 -270 5
+  FLAG F~part_netLabel_netPort~580~-285~0~gge14092~~0^^580~-285^^AT17~#0000FF~483.33~-281.44~0~start~1~Times New Roman~8pt~flag_gge613^^PL~580 -285 575 -280 560 -280 5
+         ref=['H1'] val=['KH-2.54PH180-1X15P-L11.5'] pkg=HDR-TH_15P-P2.54-V-M LCSC=C2932704 MPN=KH-2.54PH180-1X15P-L11.5
+  FLAG F~part_netLabel_gnD~650~-305~180~gge14464~~0^^650~-305^^GND~#000000~637.015625~-324.09375~0~start~1~Times New Roman~9pt~flag_gge616^^PL~650 -315 650 -305~#00000
+  FLAG F~part_netLabel_netPort~670~-690~270~gge14497~~0^^670~-690^^3.3~#FF0000~673.42~-712.03~270~~1~Times New Roman~8pt~flag_gge619^^PL~670 -690 665 -695 665 -710 675
+  FLAG F~part_netLabel_netPort~660~-295~0~gge14516~~0^^660~-295^^3.3~#FF0000~624.68~-291.44~0~~1~Times New Roman~8pt~flag_gge622^^PL~660 -295 655 -290 640 -290 640 -30
+  FLAG F~part_netLabel_netPort~1070~-640~180~gge14534~~0^^1070~-640^^AT23~#0000FF~1092.51~-636.62~0~~1~Times New Roman~8pt~flag_gge625^^PL~1070 -640 1075 -645 1090 -64
+  FLAG F~part_netLabel_netPort~1065~-620~180~gge14567~~0^^1065~-620^^AT5~#0000FF~1087.51~-616.62~0~~1~Times New Roman~8pt~flag_gge628^^PL~1065 -620 1070 -625 1085 -625
+  FLAG F~part_netLabel_netPort~875~-720~0~gge14600~~0^^875~-720^^AT-RTC_GPIO0~#0000FF~853~-716.4~0~end~1~Times New Roman~8pt~flag_gge631^^PL~875 -720 870 -715 855 -715
+  FLAG F~part_netLabel_netPort~865~-710~0~gge14636~~0^^865~-710^^AT-RTC_GPIO1~#0000FF~843~-706.4~0~end~1~Times New Roman~8pt~flag_gge634^^PL~865 -710 860 -705 845 -705
+  FLAG F~part_netLabel_netPort~875~-700~0~gge14654~~0^^875~-700^^AT-RTC_GPIO2~#0000FF~776.08~-696.49~0~~1~Times New Roman~8pt~flag_gge637^^PL~875 -700 870 -695 855 -69
+  FLAG F~part_netLabel_netPort~875~-690~0~gge14684~~0^^875~-690^^AT-RTC_GPIO3~#0000FF~776.08~-686.49~0~~1~Times New Roman~8pt~flag_gge640^^PL~875 -690 870 -685 855 -68
+  FLAG F~part_netLabel_netPort~655~-285~0~gge14717~~0^^655~-285^^AT5~#0000FF~615.15~-281.4~0~~1~Times New Roman~8pt~flag_gge643^^PL~655 -285 650 -280 635 -280 635 -290
+  FLAG F~part_netLabel_netPort~655~-275~0~gge14738~~0^^655~-275^^AT18~#0000FF~608.34~-271.51~0~~1~Times New Roman~8pt~flag_gge646^^PL~655 -275 650 -270 635 -270 635 -2
+  FLAG F~part_netLabel_netPort~655~-265~0~gge14759~~0^^655~-265^^AT23~#0000FF~609.53~-261.26~0~~1~Times New Roman~8pt~flag_gge649^^PL~655 -265 650 -260 635 -260 635 -2
+  FLAG F~part_netLabel_netPort~655~-255~0~gge14780~~0^^655~-255^^AT19~#0000FF~583.33~-251.58~0~~1~Times New Roman~8pt~flag_gge652^^PL~655 -255 650 -250 635 -250 635 -2
+  FLAG F~part_netLabel_netPort~650~-245~0~gge14801~~0^^650~-245^^SCL~#0000FF~608.6~-241.69~0~~1~Times New Roman~8pt~flag_gge655^^PL~650 -245 645 -240 630 -240 630 -250
+  FLAG F~part_netLabel_netPort~650~-235~0~gge14822~~0^^650~-235^^RX~#0000FF~613.94~-231.38~0~~1~Times New Roman~8pt~flag_gge658^^PL~650 -235 645 -230 630 -230 630 -240
+  FLAG F~part_netLabel_netPort~655~-225~0~gge14843~~0^^655~-225^^TX~#0000FF~618.85~-221.42~0~~1~Times New Roman~8pt~flag_gge661^^PL~655 -225 650 -220 635 -220 635 -230
+  FLAG F~part_netLabel_netPort~655~-215~0~gge14864~~0^^655~-215^^SDA~#0000FF~611.6~-211.69~0~~1~Times New Roman~8pt~flag_gge664^^PL~655 -215 650 -210 635 -210 635 -220
+  FLAG F~part_netLabel_netPort~650~-205~0~gge14888~~0^^650~-205^^AT-RTC_GPIO0~#0000FF~730.8125~-201.43125~0~end~1~Times New Roman~8pt~flag_gge667^^PL~650 -205 645 -200
+  FLAG F~part_netLabel_netPort~665~-195~0~gge14906~~0^^665~-195^^AT-RTC_GPIO1~#0000FF~579.38~-186.45~0~~1~Times New Roman~8pt~flag_gge670^^PL~665 -195 660 -190 645 -19
+  FLAG F~part_netLabel_netPort~665~-185~0~gge14936~~0^^665~-185^^AT-RTC_GPIO2~#0000FF~598.84~-181.66~0~~1~Times New Roman~8pt~flag_gge673^^PL~665 -185 660 -180 645 -18
+  FLAG F~part_netLabel_netPort~665~-175~0~gge14951~~0^^665~-175^^AT-RTC_GPIO3~#0000FF~591.08~-171.49~0~~1~Times New Roman~8pt~flag_gge676^^PL~665 -175 660 -170 645 -17
+  FLAG F~part_netLabel_netPort~875~-530~0~gge14999~~0^^875~-530^^AT4~#0000FF~853~-526.448~0~end~1~Times New Roman~8pt~flag_gge679^^PL~875 -530 870 -525 855 -525 855 -5
+         ref=['ANT2'] val=['ANTENNA_WIFI_MIFA'] pkg=WIFI ANTENNA MIFA INVERTED F ANTENNA LCSC= MPN=
+  FLAG F~part_netLabel_netPort~340~-725~270~gge15468~~0^^340~-725^^3.3~#FF0000~343.42~-747.04~270~~1~Times New Roman~8pt~flag_gge685^^PL~340 -725 335 -730 335 -745 345
+         ref=['C4'] val=['100nF'] pkg=C0805 LCSC=C575472 MPN=0805F104Z500CT
+  FLAG F~part_netLabel_netPort~110~-470~0~gge15585~~0^^110~-470^^D-~#0000FF~77.25~-465~0~~1~Times New Roman~8pt~flag_gge688^^PL~110 -470 105 -465 90 -465 90 -475 105 -
+  FLAG F~part_netLabel_netPort~110~-480~0~gge15606~~0^^110~-480^^D+~#0000FF~74.79~-475~0~~1~Times New Roman~8pt~flag_gge691^^PL~110 -480 105 -475 90 -475 90 -485 105 -
+   O O~665~-165~gge15996~M 661 -169 L 669 -161 M 669 -169 L 661 -161~#33cc33~0
+         ref=['C9'] val=['100nF'] pkg=C0805 LCSC=C575472 MPN=0805F104Z500CT
+  FLAG F~part_netLabel_+5V~675~-475~270~gge16101~~0^^675~-475^^+5V~#000000~685.5~-470.9375~0~start~1~Times New Roman~9pt~gge16107^^PL~685 -475 675 -475~#000000~1~0~tra
+  FLAG F~part_netLabel_gnD~670~-410~90~gge16125~~0^^670~-410^^GND~#000000~686.5078125~-406.078125~0~start~1~Times New Roman~9pt~gge16131^^PL~680 -410 670 -410~#000000~
+   J J~120~-315~2.5~#CC0000~gge7447~0
+   J J~110~-380~2.5~#CC0000~gge7465~0
+   J J~340~-685~2.5~#CC0000~gge8981~0
+   J J~180~-185~2.5~#CC0000~gge9726~0
+   J J~180~-140~2.5~#CC0000~gge9749~0
+   J J~415~-360~2.5~#CC0000~gge10347~0
+   J J~415~-400~2.5~#CC0000~gge10348~0
+   J J~430~-340~2.5~#CC0000~gge10433~0
+   J J~215~-335~2.5~#CC0000~gge15556~0
+   J J~215~-295~2.5~#CC0000~gge15557~0
+===== Sheet_2.json
+         ref=['A'] val=['A'] pkg=NONE LCSC= MPN=
+         ref=['3'] val=['WS2812B-2020'] pkg=LED-SMD_4P-L2.0-W2.0-TL_WS2812B-2020 LCSC=C965555 MPN=
+         ref=['2'] val=['WS2812B-2020'] pkg=LED-SMD_4P-L2.0-W2.0-TL_WS2812B-2020 LCSC=C965555 MPN=
+  FLAG F~part_netLabel_netPort~320~-330~180~gge448~~0^^320~-330^^RGBDATA~#0000FF~341.72~-326.62~0~~1~Times New Roman~8pt~flag_gge268^^PL~320 -330 325 -335 340 -335 340
+  FLAG F~part_netLabel_gnD~230~-330~0~gge466~~0^^230~-330^^GND~#000000~217.0078125~-303.0078125~0~start~1~Times New Roman~9pt~flag_gge271^^PL~230 -320 230 -330~#000000
+  FLAG F~part_netLabel_+5V~330~-340~270~gge496~~0^^330~-340^^+5V~#000000~340.5~-336~0~start~1~Times New Roman~9pt~flag_gge274^^PL~340 -340 330 -340~#000000~1~0~none~gg
+         ref=['1'] val=['WS2812B-2020'] pkg=LED-SMD_4P-L2.0-W2.0-TL_WS2812B-2020 LCSC=C965555 MPN=
+   R R~55~-750~~~355~505~#000000~1~0~none~gge622~0~
+         ref=['4'] val=['WS2812B-2020'] pkg=LED-SMD_4P-L2.0-W2.0-TL_WS2812B-2020 LCSC=C965555 MPN=
+  FLAG F~part_netLabel_+5V~330~-395~270~gge763~~0^^330~-395^^+5V~#000000~340.5078125~-390.9375~0~start~1~Times New Roman~9pt~flag_gge277^^PL~340 -395 330 -395~#000000~
+  FLAG F~part_netLabel_+5V~320~-445~270~gge802~~0^^320~-445^^+5V~#000000~330.5078125~-440.9375~0~start~1~Times New Roman~9pt~flag_gge280^^PL~330 -445 320 -445~#000000~
+  FLAG F~part_netLabel_+5V~335~-525~270~gge820~~0^^335~-525^^+5V~#000000~345.5078125~-520.921875~0~start~1~Times New Roman~9pt~flag_gge283^^PL~345 -525 335 -525~#00000
+  FLAG F~part_netLabel_gnD~250~-480~270~gge856~~0^^250~-480^^GND~#000000~207.5234375~-475.9375~0~start~1~Times New Roman~9pt~flag_gge286^^PL~240 -480 250 -480~#000000~
+  FLAG F~part_netLabel_gnD~250~-435~270~gge883~~0^^250~-435^^GND~#000000~207.5234375~-430.921875~0~start~1~Times New Roman~9pt~flag_gge289^^PL~240 -435 250 -435~#00000
+  FLAG F~part_netLabel_gnD~250~-385~270~gge910~~0^^250~-385^^GND~#000000~207.5234375~-380.921875~0~start~1~Times New Roman~9pt~flag_gge292^^PL~240 -385 250 -385~#00000

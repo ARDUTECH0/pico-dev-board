@@ -1,0 +1,102 @@
+Header pads (x,y in 10-mil units):
+  H1. 1 GND            (4077.5,3314.5)
+  H1. 2 3.3            (4087.5,3314.5)
+  H1. 3 AT5            (4097.5,3314.5)
+  H1. 4 AT18           (4107.5,3314.5)
+  H1. 5 AT23           (4117.5,3314.5)
+  H1. 6 AT19           (4127.5,3314.5)
+  H1. 7 SCL            (4137.5,3314.5)
+  H1. 8 RX             (4147.5,3314.5)
+  H1. 9 TX             (4157.5,3314.5)
+  H1.10 SDA            (4167.5,3314.5)
+  H1.11 AT-RTC_GPIO0   (4177.5,3314.5)
+  H1.12 AT-RTC_GPIO1   (4187.5,3314.5)
+  H1.13 AT-RTC_GPIO2   (4197.5,3314.5)
+  H1.14 AT-RTC_GPIO3   (4207.5,3314.5)
+  H1.15 GND            (4217.5,3314.5)
+  H2. 1 GND            (4077.6,3225.1)
+  H2. 2 +5V            (4087.6,3225.1)
+  H2. 3 AT17           (4097.6,3225.1)
+  H2. 4 AT16           (4107.6,3225.1)
+  H2. 5 AT15           (4117.6,3225.1)
+  H2. 6 AT13           (4127.6,3225.1)
+  H2. 7 AT12           (4137.6,3225.1)
+  H2. 8 AT14           (4147.6,3225.1)
+  H2. 9 AT27           (4157.6,3225.1)
+  H2.10 AT26           (4167.6,3225.1)
+  H2.11 AT25           (4177.6,3225.1)
+  H2.12 AT33           (4187.6,3225.1)
+  H2.13 AT32           (4197.6,3225.1)
+  H2.14 AT35           (4207.6,3225.1)
+  H2.15 AT34           (4217.6,3225.1)
+
+Silk labels -> nearest pad (any component):
+  'vcc'        layer=4 at (4082.6,3242.1) rot=0 -> nearest header H2.1 (GND) d=4.50mm; nearest pad C4.1 (EN)
+  'GND'        layer=3 at (4072.1,3234.1) rot=0 -> nearest header H2.1 (GND) d=2.68mm; nearest pad C9.2 (+5V)
+  '5V'         layer=3 at (4084.1,3233.6) rot=0 -> nearest header H2.2 (+5V) d=2.33mm; nearest pad C4.1 (EN)
+  'A17'        layer=3 at (4093.1,3233.1) rot=0 -> nearest header H2.3 (AT17) d=2.33mm; nearest pad SW2.1 (EN)
+  'A16'        layer=3 at (4102.1,3233.1) rot=0 -> nearest header H2.3 (AT17) d=2.33mm; nearest pad SW2.1 (EN)
+  'A15'        layer=3 at (4113.6,3232.1) rot=0 -> nearest header H2.5 (AT15) d=2.05mm; nearest pad DTR1.3 (EN)
+  'A13'        layer=3 at (4124.1,3233.6) rot=0 -> nearest header H2.6 (AT13) d=2.33mm; nearest pad DTR1.3 (EN)
+  'A26'        layer=3 at (4163.1,3233.6) rot=0 -> nearest header H2.10 (AT26) d=2.44mm; nearest pad H2.10 (AT26)
+  'A27'        layer=3 at (4152.6,3233.6) rot=0 -> nearest header H2.8 (AT14) d=2.50mm; nearest pad H2.8 (AT14)
+  'A14'        layer=3 at (4143.1,3233.6) rot=0 -> nearest header H2.8 (AT14) d=2.44mm; nearest pad H2.8 (AT14)
+  'A12'        layer=3 at (4133.6,3233.1) rot=0 -> nearest header H2.7 (AT12) d=2.27mm; nearest pad H2.7 (AT12)
+  'A34'        layer=3 at (4213.1,3233.6) rot=0 -> nearest header H2.15 (AT34) d=2.44mm; nearest pad H2.15 (AT34)
+  'A35'        layer=3 at (4203.1,3233.6) rot=0 -> nearest header H2.14 (AT35) d=2.44mm; nearest pad H2.14 (AT35)
+  'A32'        layer=3 at (4192.6,3233.6) rot=0 -> nearest header H2.12 (AT33) d=2.50mm; nearest pad H2.12 (AT33)
+  'A33'        layer=3 at (4182.6,3233.6) rot=0 -> nearest header H2.11 (AT25) d=2.50mm; nearest pad H2.11 (AT25)
+  'A25'        layer=3 at (4173.1,3233.6) rot=0 -> nearest header H2.11 (AT25) d=2.44mm; nearest pad H2.11 (AT25)
+  'NC'         layer=3 at (4215.0,3309.0) rot=0 -> nearest header H1.15 (GND) d=1.53mm; nearest pad H1.15 (GND)
+  'A39'        layer=3 at (4204.0,3309.0) rot=0 -> nearest header H1.14 (AT-RTC_GPIO3) d=1.66mm; nearest pad H1.14 (AT-RTC_GPIO3)
+  'A38'        layer=3 at (4193.0,3309.0) rot=0 -> nearest header H1.13 (AT-RTC_GPIO2) d=1.81mm; nearest pad H1.13 (AT-RTC_GPIO2)
+  'VN'         layer=3 at (4184.5,3309.0) rot=0 -> nearest header H1.12 (AT-RTC_GPIO1) d=1.59mm; nearest pad H1.12 (AT-RTC_GPIO1)
+  'VP'         layer=3 at (4175.0,3309.0) rot=0 -> nearest header H1.11 (AT-RTC_GPIO0) d=1.53mm; nearest pad H1.11 (AT-RTC_GPIO0)
+  'TX'         layer=3 at (4155.0,3309.0) rot=0 -> nearest header H1.9 (TX) d=1.53mm; nearest pad H1.9 (TX)
+  'SDA'        layer=3 at (4163.5,3309.0) rot=0 -> nearest header H1.10 (SDA) d=1.73mm; nearest pad H1.10 (SDA)
+  'RX'         layer=3 at (4145.0,3309.0) rot=0 -> nearest header H1.8 (RX) d=1.53mm; nearest pad H1.8 (RX)
+  'SCL'        layer=3 at (4134.1,3309.1) rot=0 -> nearest header H1.7 (SCL) d=1.64mm; nearest pad H1.7 (SCL)
+  'A19'        layer=3 at (4124.0,3309.0) rot=0 -> nearest header H1.6 (AT19) d=1.66mm; nearest pad H1.6 (AT19)
+  'A23'        layer=3 at (4113.5,3309.0) rot=0 -> nearest header H1.5 (AT23) d=1.73mm; nearest pad H1.5 (AT23)
+  'A5'         layer=3 at (4095.0,3309.0) rot=0 -> nearest header H1.3 (AT5) d=1.53mm; nearest pad H1.3 (AT5)
+  'A18'        layer=3 at (4103.5,3309.0) rot=0 -> nearest header H1.4 (AT18) d=1.73mm; nearest pad H1.4 (AT18)
+  '3.3V'       layer=3 at (4083.0,3309.5) rot=0 -> nearest header H1.2 (3.3) d=1.71mm; nearest pad H1.2 (3.3)
+  'GND'        layer=3 at (4071.5,3309.5) rot=0 -> nearest header H1.1 (GND) d=1.98mm; nearest pad H1.1 (GND)
+  'EN'         layer=3 at (4112.1,3248.6) rot=90 -> nearest header H2.4 (AT16) d=6.08mm; nearest pad DTR1.1 (R3_1)
+  'BOOT'       layer=3 at (4111.6,3282.6) rot=270 -> nearest header H1.4 (AT18) d=8.18mm; nearest pad U5.2 (RX)
+  'SeifEmad'   layer=3 at (4225.1,3290.6) rot=270 -> nearest header H1.15 (GND) d=6.38mm; nearest pad C7.2 (3.3)
+
+Tracks on board-outline layer 10 / orphan nets:
+   1 layer 10 net '' 4067.6861 3217.9989 4236.9771 3217.9989
+   1 layer 10 net '' 4048.0011 3300.6759 4048.0011 3237.6839
+   1 layer 10 net '' 4236.9771 3320.3609 4067.6861 3320.3609
+   1 layer 10 net '' 4256.6621 3237.6839 4256.6621 3300.6759
+   1.9685 layer 3 net 'S$20336' 4231.55 3209.55 4231.55 3216.55 4257.8 3242.8 4260.3 3240.3 4231.55 3211.55 4237.05 3211.55 4259.55 3234.05 4264.55 3234.05
+   1.9685 layer 3 net 'S$20336' 4071.552 3327.05 4072.052 3319.05 4046.302 3292.8 4042.802 3296.3 4071.552 3325.05 4066.052 3325.05 4043.552 3302.55 4038.552 3302.55
+   1.9685 layer 3 net 'S$20336' 4040.052 3242.05 4049.052 3242.05 4074.302 3216.8 4070.802 3213.3 4042.052 3242.05 4042.052 3236.55 4064.552 3214.05 4064.552 3209.05
+   1.9685 layer 3 net 'S$20336' 4230.93 3324.68 4239.93 3324.68 4265.18 3299.43 4261.68 3295.93 4232.93 3324.68 4232.93 3319.18 4260.43 3291.68 4260.43 3291.68 4269.052 3288.55
+   0.9843 layer 3 net 'S$13028' 4203.052 3266.55 4203.552 3267.05 4203.552 3268.05
+  outline bbox: 53.00 x 26.00 mm
+
+ COPPERAREA COPPERAREA~1~2~GND~M 4040.052 3200.55 L 4231.052 3200.55 L 4234.552 3204.05 L 4234.552 3373.05 L 4213.052 3394.55 L 3906.552 3394.55 L 3906.552 3275.05 L 3906.052 3274.55 L3906.052,3265.05 L3923.552,3247.55 Z~1~solid~gge20450~spoke~none~[["M 4132.93077 3275.97102 L 4132.78759 3275.93215 4132.66842 3275.84377 4132.58966 3275.71804 4132.56215 3275.57225 4132.56215 3253.18965 4132.5312 3252.87537 413
+
+ SVGNODE SVGNODE~{"gId":"gge13076","nodeName":"path","nodeType":1,"layerid":"4","attrs":{"d":"M 4212.5815 3232.8759 L 4212.6424 3232.8798 L 4212.8045 3232.8959 L 4212.9667 3232.9119 L 4213.109 3232.9367 L 4213.2513 3232.9615 L 4213.374 3232.9911 L 4213.4967 3233.0208 L 4213.719 3233.0817 L 4213.9413 3233.1426 L 4215.0779 3233.4317 L 4216.2145 3233.7209 L 4216.9092 3233.8946 L 4217.6038 3234.0683 L 4218.198
+
+ DIMENSION DIMENSION~12~M4239,3195.0518L4183.3636,3195.0518M4105.6364,3195.0518L4050,3195.0518M4233,3193.5518L4239,3195.0518L4233,3196.5518M4056,3193.5518L4050,3195.0518L4056,3196.5518M 4112.18 3184.96L4107.64 3191.32 L4114.45 3191.32 M 4112.18 3184.96L4112.18 3194.51 M 4119.73 3184.96L4118.36 3185.42 L4117.91 3186.32 L4117.91 3187.23 L4118.36 3188.14 L4119.27 3188.6 L4121.09 3189.05 L4122.45 3189.51 L4123.3
+
+ DIMENSION DIMENSION~12~M3984.4513,3227.5L3984.4513,3317M3982.9513,3233.5L3984.4513,3227.5L3985.9513,3233.5M3982.9513,3311L3984.4513,3317L3985.9513,3311M 3970.1377 3308.6549L3969.6777 3308.6549 L3968.7677 3308.2049 L3968.3177 3307.7549 L3967.8577 3306.8449 L3967.8577 3305.0249 L3968.3177 3304.1149 L3968.7677 3303.6549 L3969.6777 3303.2049 L3970.5877 3303.2049 L3971.4977 3303.6549 L3972.8577 3304.5649 L3977.4
+
+ COPPERAREA COPPERAREA~1~1~GND~M 4039.052 3203.55 L 4228.552 3203.55 L 4234.052 3209.05 L 4234.052 3353.05 L 4209.052 3378.05 L 3931.552 3378.05 L 3920.052 3366.55 L 3920.052 3288.05 L 3981.052 3227.05 L3981.052,3212.05 L3978.052,3209.05 Z~1~solid~gge20411~spoke~none~[["M 4158.27581 3258.5065 L 4158.15615 3258.51829 4157.98219 3258.49683 4157.8341 3258.40306 4157.74032 3258.25497 4157.68901 3257.77185 4157.60
+
+ SVGNODE SVGNODE~{"gId":"gge13055","nodeName":"path","nodeType":1,"layerid":"3","attrs":{"d":"M 4229.971 3222.633 L 4229.97 3222.6178 L 4229.966 3222.5773 L 4229.962 3222.5367 L 4229.9558 3222.5012 L 4229.9496 3222.4656 L 4229.9422 3222.4349 L 4229.9348 3222.4042 L 4229.9196 3222.3486 L 4229.9044 3222.2931 L 4229.8321 3222.0089 L 4229.7598 3221.7248 L 4229.7164 3221.5511 L 4229.6729 3221.3775 L 4229.6352 3
+
+ HOLE HOLE~4242.052~3229.55~5.9055~gge8200~0
+
+ HOLE HOLE~4242.052~3308.55~5.9055~gge8230~0
+
+ HOLE HOLE~4060~3306~5.9055~gge8245~0
+
+ HOLE HOLE~4058.052~3235.05~5.9055~gge8269~0
+
+VIA diameters/drill: Counter({('2.4', '0.6'): 74, ('1.9686', '0.6'): 74, ('2.4016', '0.7874'): 3, ('2.4016', '0.6004'): 3, ('2.4016', '0.6'): 1})
+VIA nets: Counter({'GND': 27, '': 22, '+5V': 17, '3.3': 15, 'BOOT': 8, 'USB1_A5': 6, 'AT17': 5, 'DTR': 4, 'SDA': 4, 'TX': 4, 'R2_1': 4, 'RTS': 3, 'D+': 3, 'D-': 3, 'AT16': 2, 'RGBDATA': 2, '2_3': 2, '3_1': 2, 'AT15': 2, 'SCL': 2, 'USB1_B5': 2, 'EN': 2, 'R3_1': 2, 'U2_20': 2, 'U5_4': 1, 'AT34': 1, 'AT-RTC_GPIO3': 1, 'AT-RTC_GPIO2': 1, 'AT-RTC_GPIO1': 1, 'AT-RTC_GPIO0': 1, 'AT19': 1, 'AT23': 1, 'AT18': 1, 'AT5': 1})

@@ -1,0 +1,18 @@
+# Render work files, downloaded 3D models and previews
+build/
+
+# Python
+__pycache__/
+*.pyc
+
+# Arduino build output
+*.bin
+*.elf
+*.map
+
+# Local factory test logs (keep the example in docs/factory-test/results)
+/factory_test_log.csv
+
+# OS files
+Thumbs.db
+.DS_Store

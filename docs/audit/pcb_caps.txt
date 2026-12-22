@@ -1,0 +1,9 @@
+C1 (Bottom) net=3.3     nearest same-net IC pad: U3.4 5.5 mm
+C2 (Top) net=U2_10   nearest same-net IC pad: U2.10 3.8 mm
+C3 (Top) net=U5_4    nearest same-net IC pad: U5.4 8.4 mm
+C4 (Top) net=EN      nearest same-net IC pad: U1.9 34.2 mm
+C5 (Top) net=3.3     nearest same-net IC pad: U1.46 3.0 mm
+C6 (Top) net=U2_20   nearest same-net IC pad: U2.20 3.3 mm
+C7 (Top) net=3.3     nearest same-net IC pad: U1.46 3.2 mm
+C8 (Bottom) net=+5V     nearest same-net IC pad: U3.3 3.2 mm
+C9 (Bottom) net=+5V     nearest same-net IC pad: U3.3 9.1 mm

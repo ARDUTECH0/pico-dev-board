@@ -1,0 +1,26 @@
+timestamp_utc,board_serial,mac,ft_version,operator,test,status,measured,limit
+2026-12-22T05:55:38Z,,d4:d4:da:83:58:44,0.1.0,"Claude (automated, auto mode)",CHIP_MODEL,INFO,ESP32-PICO-D4 rev100,
+2026-12-22T05:55:38Z,,d4:d4:da:83:58:44,0.1.0,"Claude (automated, auto mode)",MAC,INFO,d4:d4:da:83:58:44,
+2026-12-22T05:55:38Z,,d4:d4:da:83:58:44,0.1.0,"Claude (automated, auto mode)",SDK,INFO,v5.5.5,
+2026-12-22T05:55:38Z,,d4:d4:da:83:58:44,0.1.0,"Claude (automated, auto mode)",FLASH_SIZE,PASS,4194304,4194304
+2026-12-22T05:55:38Z,,d4:d4:da:83:58:44,0.1.0,"Claude (automated, auto mode)",I2C_SCAN,PASS,0x68,0x68 present
+2026-12-22T05:55:38Z,,d4:d4:da:83:58:44,0.1.0,"Claude (automated, auto mode)",IMU_WHOAMI,PASS,0x68,0x68
+2026-12-22T05:55:38Z,,d4:d4:da:83:58:44,0.1.0,"Claude (automated, auto mode)",IMU_ACCEL,PASS,1.054g,0.90-1.10g
+2026-12-22T05:55:38Z,,d4:d4:da:83:58:44,0.1.0,"Claude (automated, auto mode)",IMU_GYRO,PASS,1.39dps,<=20dps and changing
+2026-12-22T05:55:38Z,,d4:d4:da:83:58:44,0.1.0,"Claude (automated, auto mode)",IMU_TEMP,PASS,26.1C, 5-70C
+2026-12-22T05:55:38Z,,d4:d4:da:83:58:44,0.1.0,"Claude (automated, auto mode)",LEDS,SKIP,auto mode,
+2026-12-22T05:55:38Z,,d4:d4:da:83:58:44,0.1.0,"Claude (automated, auto mode)",BOOT_BUTTON,SKIP,auto mode,
+2026-12-22T05:55:38Z,,d4:d4:da:83:58:44,0.1.0,"Claude (automated, auto mode)",WIFI_SCAN,PASS,8 networks,>=1
+2026-12-22T05:55:38Z,,d4:d4:da:83:58:44,0.1.0,"Claude (automated, auto mode)",WIFI_BEST_RSSI,INFO,-53dBm,
+2026-12-22T05:55:38Z,,d4:d4:da:83:58:44,0.1.0,"Claude (automated, auto mode)",RESULT,PASS,d4:d4:da:83:58:44,
+2026-12-22T06:00:15Z,,d4:d4:da:83:58:44,0.1.0,"Owner (visual) + Claude (serial), interactive run",FLASH_SIZE,PASS,4194304,4194304
+2026-12-22T06:00:15Z,,d4:d4:da:83:58:44,0.1.0,"Owner (visual) + Claude (serial), interactive run",I2C_SCAN,PASS,0x68,0x68 present
+2026-12-22T06:00:15Z,,d4:d4:da:83:58:44,0.1.0,"Owner (visual) + Claude (serial), interactive run",IMU_WHOAMI,PASS,0x68,0x68
+2026-12-22T06:00:15Z,,d4:d4:da:83:58:44,0.1.0,"Owner (visual) + Claude (serial), interactive run",IMU_ACCEL,PASS,1.053g,0.90-1.10g
+2026-12-22T06:00:15Z,,d4:d4:da:83:58:44,0.1.0,"Owner (visual) + Claude (serial), interactive run",IMU_GYRO,PASS,1.34dps,<=20dps and changing
+2026-12-22T06:00:15Z,,d4:d4:da:83:58:44,0.1.0,"Owner (visual) + Claude (serial), interactive run",IMU_TEMP,PASS,29.0C,5-70C
+2026-12-22T06:00:15Z,,d4:d4:da:83:58:44,0.1.0,"Owner (visual) + Claude (serial), interactive run",LEDS,PASS,"owner observed all 4 LEDs red, green, blue, white (firmware line FT,LEDS,FAIL was caused by a neutral serial reply, not by the LEDs)",operator confirms R G B W
+2026-12-22T06:00:15Z,,d4:d4:da:83:58:44,0.1.0,"Owner (visual) + Claude (serial), interactive run",BOOT_BUTTON,PASS,press+release seen (measured by firmware),press+release
+2026-12-22T06:00:15Z,,d4:d4:da:83:58:44,0.1.0,"Owner (visual) + Claude (serial), interactive run",WIFI_SCAN,PASS,6 networks,>=1
+2026-12-22T06:00:15Z,,d4:d4:da:83:58:44,0.1.0,"Owner (visual) + Claude (serial), interactive run",WIFI_BEST_RSSI,INFO,-46dBm,
+2026-12-22T06:00:15Z,,d4:d4:da:83:58:44,0.1.0,"Owner (visual) + Claude (serial), interactive run",RESULT,PASS,"all tests pass (LEDS by operator observation)",
