@@ -35,6 +35,14 @@ Arduino IDE, and you have motion and colour working before you wire anything.
 
 ![What each part on the bottom side does](docs/images/features_bottom.png)
 
+### Close-ups
+
+| | |
+|---|---|
+| ![ESP32-PICO-D4 and antenna](docs/images/details/detail_esp32.png) | ![USB-C and buttons](docs/images/details/detail_usb.png) |
+
+*All images in this section are 3D renders made from the board's design files.*
+
 ## Pinout
 
 ![PICO Dev Board pinout](docs/images/pinout.png)

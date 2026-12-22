@@ -42,8 +42,8 @@ CARDS = {
               "Press detected by the factory test"),
              (["SW2"], "EN / RESET button", "Restarts the ESP32 without unplugging.", ""),
              (["DTR1"], "Auto-program transistors",
-              "DTR1 here, and RTS1 next to the sensor, let the PC reset the chip and start download mode "
-              "on its own.",
+              "Two small transistors (one here, one next to the sensor) let the PC reset the chip and start "
+              "upload mode on its own.",
               "Automatic upload works on a prototype")]),
     "imu": ("03 · Sense & show", "Motion sensor and RGB LEDs",
             "Motion sensing and colour feedback built in, before you wire anything.",

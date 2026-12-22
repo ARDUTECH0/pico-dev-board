@@ -16,3 +16,6 @@ __pycache__/
 # OS files
 Thumbs.db
 .DS_Store
+
+# Close-up card sources (regenerate with tools/graphics/make_details.py)
+docs/images/details/*.svg

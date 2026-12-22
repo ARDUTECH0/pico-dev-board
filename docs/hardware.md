@@ -25,6 +25,11 @@ the board's design files and the manufacturers' datasheets. Anything not yet kno
 
 CPU, memory, clock and radio figures are from the ESP32-PICO Series Datasheet v1.5.
 
+## Close-ups
+
+![ESP32-PICO-D4 and antenna, 3D render](images/details/detail_esp32.png)
+![USB-C and buttons, 3D render](images/details/detail_usb.png)
+
 ## On-board connections
 
 | Function | GPIO | Notes |
